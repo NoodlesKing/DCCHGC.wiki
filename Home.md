@@ -10,7 +10,7 @@ Viel Spaß beim Erkunden und Spielen!
 
 Dieses Wiki wird maintained durch das Prinzip von Legacy Points welches hierunter erklärt wird.
 
-## Legacy Points
+# Legacy Points
 
 In our busy modern lives, it’s pretty hard to keep a steady campaign going. That’s one of the reasons Goodman Games’ Road Crew initiative is so cool. You are encouraged to just go to public spaces and judge DCC RPG for anyone willing to play.And since the DCC RPG is inspired by Appendix N literature, the adventures we usually play with it are mostly independent from one another, like a tale from the pages of Fritz Leiber or Robert E. Howard.
 
@@ -43,7 +43,8 @@ What we do as judges is to clearly define certain player roles and respective ta
 For Road Crew games, just taking part in one ofthe games gives 1Legacy Point to a player,too.
 
 Naturally, not all roles would fit every group, and some of them might not make sense for every game. But these are ones I identified where responsibility could be assigned to a single player. Assigning roles not only helps unload the judge of every responsibility for game session preparation, but also makes players more engaged and committed to the game.
-### Players can use Legacy Points in the following ways:
+
+## Players can use Legacy Points in the following ways:
 
 - Trade one to allow a single reroll of any ability, spell, or skill check or saving throw for your current character.
 
@@ -53,7 +54,7 @@ Naturally, not all roles would fit every group, and some of them might not make 
 
 - Trade one or more for 1d6 XPper Legacy Point spent for newly created characters,allowing them to begin the game at a higher level (likely not appropriate for funnels).
 
-### Additional Ideas
+## Additional Ideas
 - Obituarist: Keeps a Log of all character deaths including how they died as well as a reasonable amount of character background.
 - Librarian: Looks through DCC Materials and finds and organizes materials and tables that might interest the group into this wiki.
 - Hype DJ: Organizes Background Musik for Online play.
