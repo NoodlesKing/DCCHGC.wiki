@@ -20,7 +20,10 @@ Additionally,at our own tables, there are players that are willing to accept mor
 
 To reward these people, a few games have been using something called Legacy Points, and it could be really fun to add this to DCC RPG. Players earn Legacy Points instead of their characters, and they can spend it in a number of ways as described below.
 
-What we do as judges is to clearly define certain player roles and respective tasks associated with them that players can take on to earn Legacy Points. Players who perform one (or more) of these roles in a game session earn 1 Legacy Point per role to spend as described below. The roles and their associated respective tasks are:
+What we do as judges is to clearly define certain player roles and respective tasks associated with them that players can take on to earn Legacy Points. Players who perform one (or more) of these roles in a game session earn 1 Legacy Point per role to spend as described below.
+
+## Roles
+The roles and their associated respective tasks are:
 
 - Cartographer: Draws maps of the places the party is exploring,like dungeons, cities, and forests, so players can orient themselves within the game world.
 
