@@ -11,3 +11,6 @@
 # Potentially interesting additional material that needs to be bought or acquired through other questionable means
 - The Annual https://goodman-games.com/store/product/dcc-rpg-annual-pdf/
 - Hubris https://goodman-games.com/store/product/hubris-a-world-of-visceral-adventure-softcover/
+
+# Additional Links to Ressources
+- Some stuff on Monster porting as well as other basic stuff. http://peoplethemwithmonsters.blogspot.com/p/dcc-rpg-resources.html
