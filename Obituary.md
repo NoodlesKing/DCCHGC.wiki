@@ -1,0 +1,1 @@
+- Example: Example died heroically showing others how to not die. He was a beloved level-0 Character with the occupation of Max Mustermann.
