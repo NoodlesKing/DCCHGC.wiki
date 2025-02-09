@@ -1,14 +1,14 @@
-# Willkommen im DCCHGC-Wiki!
+# Welcome to the DCCHGC-Wiki!
 
-Tauche ein in die faszinierende Welt von DCCHGC – unserer einzigartigen RPG-Runde, in der spannende Abenteuer, tiefgehende Charakterentwicklungen und packende Geschichten aufeinandertreffen.
+Dive into the fascinating world of DCCHGC – our unique RPG campaign where thrilling adventures, deep character development, and gripping stories come together.
 
-Dieses Wiki dient als zentrale Anlaufstelle für alle Spieler und Interessierten, um sich über die Welt, die Charaktere, die Regeln und die bisherigen Ereignisse zu informieren. Hier findest du detaillierte Hintergründe zu den Fraktionen, Orten und Legenden, die das Universum von DCCHGC prägen.
+This wiki serves as the central hub for all players and interested parties to learn about the world, characters, rules, and past events. Here, you'll find detailed background information on the factions, locations, and legends that shape the universe of DCCHGC.
 
-Egal, ob du ein neuer Mitspieler bist oder ein erfahrener Veteran – dieses Wiki wird dir helfen, den Überblick über die Geschehnisse zu behalten und dich noch tiefer in die Welt von DCCHGC einzufühlen.
+Whether you're a new player or a seasoned veteran, this wiki will help you keep track of events and immerse yourself even further in the world of DCCHGC.
 
-Viel Spaß beim Erkunden und Spielen!
+Enjoy exploring and playing!
 
-Dieses Wiki wird maintained durch das Prinzip von Legacy Points welches hierunter erklärt wird.
+This wiki is maintained through the principle of Legacy Points, which is explained below.
 
 # Legacy Points
 
