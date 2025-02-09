@@ -39,7 +39,7 @@ The roles and their associated respective tasks are:
 - Monster Cataloger: Keeps track of encountered monsters.
 - Torchbearer: Keeps track of who is carrying light sources and other important environmental boons and banes,
 
-## Irregular
+## Irregulars
 - Librarian: Looks through DCC Materials and finds and organizes materials and tables that might interest the group in this wiki.
 - Flesher Outer: Occasionally, there might be people, places, or the like that are only names until more details are created for them. The Flesher Outer deals with fleshing out material when it presents itself.
 - Last Rites Priest: Organizes a (Virtual) Burial for characters that died, providing honor and fame to the fallen.
