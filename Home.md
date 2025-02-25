@@ -54,6 +54,12 @@ Just taking part in one of the games for Road Crew games gives 1 Legacy Point to
 
 Naturally, not all roles would fit every group, and some of them might not make sense for every game. However, I identified the ones where responsibility could be assigned to a single player. Assigning roles not only helps unload the judge of every responsibility for game session preparation but also makes players more engaged and committed to the game.
 
+## Tracking
+
+- Aregeion |
+
+- Tjapka |
+
 ## Players can use Legacy Points in the following ways:
 
 - Trade one to allow a single reroll of any ability, spell, skill check, or saving throw for your current character.
