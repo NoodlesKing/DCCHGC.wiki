@@ -56,7 +56,7 @@ Naturally, not all roles would fit every group, and some of them might not make 
 
 ## Tracking
 
-- Aregeion |
+- Aregeion ||
 
 - Tjapka |
 
