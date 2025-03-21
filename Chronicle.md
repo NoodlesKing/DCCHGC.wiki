@@ -1,5 +1,5 @@
 ### 03.02.2025
-In this session we set up the wiki at https://github.com/NoodlesKing/DCCHGC/wiki.
+Hier habe ich dieses Wiki aufgesetzt https://github.com/NoodlesKing/DCCHGC/wiki.
 
 ### 10.02.2025 und 25.02.2025
 Tag des: Heute erschien plötzlich des Bauerns Wittek Junge im Dorfe und berichtete völlig außer Atem von einer Statue, die auf seinem Acker nahe dem Dorfe gefunden worden ist. Von dieser Neuigkeit aufgebracht folgte ihm das gesamte Dorf zu besagtem Platze und wir begannen gemeinsam zu graben. Je weiter wir besagte Statue frei legten, desto mehr wunderten wir uns über den Bewuchs. Zunächst wunderte sich der ein oder andere berechtigt, weshalb an dieser Stelle so viele Blumen wächsen, Doch nach einiger Zeit wurde uns allen klar, dass diese Blumen nicht an dieser Stelle gewachsen waren, sondern dass sie wuchsen, während wir gruben!
