@@ -106,4 +106,28 @@ Wir gedenken der Gefallenen, die ihr Leben (meist sehr schnell und unschön) lie
 
 ## 25.03.2025
 
-TBD
+**In Memoriam: Die Gefallenen der Festung des Grauens**
+
+Wir gedenken jener wackeren Helden der Stufe Null, die auszogen, das Abenteuer zu suchen, und stattdessen ein jähes Ende fanden. Ihre Reise durch die modrige Festung und über den unterirdischen See war kurz, aber ereignisreich (zumindest bis zum Exitus).
+
+* **Wigbert** (Hirte, Spieler: Aregeion) – Verabschiedete sich um **19:24 Uhr** mit einem beherzten Sprung... äh... Fall in einen Brunnen. Schwerkraft: 1, Wigbert: 0. Er suchte wohl nach dem Sinn des Lebens am falschen Ort – nämlich ganz unten.
+
+* **Ferdinand Falle** (Fallensteller, Spieler: syNN) – Wurde seinem Namen um **20:15 Uhr** nicht gerecht und tappte prompt in die Falle der Turmverteidiger. Ironie kann so schmerzhaft sein.
+
+* **Hartmut** (Halbling-Handschuhmacher, Spieler: Aregeion) – Folgte Ferdinand nur eine Minute später um **20:16 Uhr** ins Verderben. Vielleicht wollte er den Angreifern nur schnell ein Paar maßgeschneiderte Handschuhe anbieten? Das Angebot wurde... abgelehnt.
+
+* **Schrei!** (Schreiber, Spieler: Frickel) – Tat um **20:25 Uhr** genau das, was sein Name vermuten ließ, bevor er endgültig verstummte. Seine letzte Notiz bleibt ungeschrieben.
+
+* **RübenRalf** (Rübenbauer, Spieler: Frickel) – Traf um **20:35 Uhr** im Turm auf ein geflügeltes Etwas und lernte auf die harte Tour, dass Rüben leichter zu handhaben sind als fliegende Monstrositäten. Plattgemacht wie eine überreife Rübe.
+
+* **Elfter Salbei** (Elfischer Weiser, Spieler: Frickel) – Seine Weisheit half ihm um **20:36 Uhr** auch nicht mehr weiter. Kurz nach dem Rübenbauern segnete auch er das Zeitliche. Vermutlich war die Kombination aus Chaos und fallenden Bauernteilen zu viel für seine elfische Gelassenheit.
+
+* **Eberhard** (Alchemist, Spieler: Aregeion) – Wurde um **21:48 Uhr** während der Bootsfahrt unsanft von Bord gezerrt. Ein Tentakel fand ihn offenbar... anziehend. Seine Experimente führt er nun in feuchteren Gefilden durch.
+
+* **Gerwald** (Marktschreier, Spieler: Aregeion) – Gab um **22:14 Uhr** alles als menschlicher Türstopper. Seine "Hodor"-Imitation war leidenschaftlich, aber nicht sehr langlebig. Die Marktschreie wichen Schmerzensschreien.
+
+* **Jens Juwel** (Juwelier, Spieler: syNN) – Erlitt um **22:25 Uhr** das ultimative Pech: Wurde versehentlich zusammen mit dem Schaf geopfert, um die Bootsfahrt zu ermöglichen. Man hielt ihn wohl für besonders wertvoll... oder besonders wollig. Ein tragisches Missverständnis am Ufer des Sees.
+
+---
+
+Neun Leben ausgelöscht, bevor das Abenteuer richtig begann. Die verbleibenden sieben Charaktere konnten mit dem Schiff entkommen und werden die Geschichten (und die Traumata) ihrer gefallenen Kameraden weitertragen. Mögen die Würfel den Überlebenden gnädiger sein!
